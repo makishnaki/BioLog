@@ -1,5 +1,5 @@
 # BioLog - Сервис ежедневного мониторинга показателей здоровья   
-✧･ﾟ: *✧･ﾟ:* [ссылка на гитхаб проекта](https://github.com/makishnaki/BioLog1.3/tree/master) *:･ﾟ✧*:･ﾟ✧   
+✧･ﾟ: *✧･ﾟ:* [ссылка на файлы проекта](https://github.com/makishnaki/BioLog1.3/tree/master) *:･ﾟ✧*:･ﾟ✧   
 
 
 
